@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+venvvenv/
+ENV/
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Data and outputs
+outputs/
+results/
+logs/
+audio/
+image/
+dataset/
+data/
+
+# Large model artifacts and checkpoints
+checkpoints/
+weights/
+models/
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.pth.tar
+*.tar
+*.tar.gz
+*.zip
+*.h5
+*.bin
+
+# Ignore local virtual envs and caches
+pip-wheel-metadata/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
